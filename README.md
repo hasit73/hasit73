@@ -5,7 +5,7 @@
 - 🔭 Currently a contract engineer on a **research-based browser agent project**, focused on reusable tool generation, agentic workflows, and automated evaluation.
 - 🧠 Interested in **AI agents, RAG pipelines, tool synthesis, LLM evaluation, and production backend architecture**.
 - 🛠️ I enjoy taking AI features from prototype to production — where the real engineering problems show up.
-- 🌐 Portfolio: [hasit73.github.io/portfolio](https://hasit73.github.io/portfolio/)
+- 🌐 Portfolio: [hasitparmar-portfolio](https://hasitparmar-portfolio.netlify.app/)
 - 📫 Reach me: [hasitparmar007@gmail.com](mailto:hasitparmar007@gmail.com)
 
 ## 🌐 Socials:
